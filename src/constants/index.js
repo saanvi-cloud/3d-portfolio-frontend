@@ -42,19 +42,19 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
+    title: "constants/index.js",
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "constants/index.js",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "constants/index.js",
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "constants/index.js",
     icon: creator,
   },
 ];
