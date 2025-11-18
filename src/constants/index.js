@@ -4,21 +4,20 @@ import {
   creator,
   web,
   javascript,
-  typescript,
   html,
   css,
   reactjs,
-  redux,
   tailwind,
   nodejs,
   mongodb,
   git,
-  figma,
+  python,
+  mysql,
   docker,
   meta,
-  starbucks,
-  tesla,
-  shopify,
+  book,
+  degree,
+  internship,
   carrent,
   jobit,
   tripguide,
@@ -40,24 +39,24 @@ export const navLinks = [
   },
 ];
 
-const services = [
-  {
-    title: "constants/index.js",
-    icon: web,
-  },
-  {
-    title: "constants/index.js",
-    icon: mobile,
-  },
-  {
-    title: "constants/index.js",
-    icon: backend,
-  },
-  {
-    title: "constants/index.js",
-    icon: creator,
-  },
-];
+// const services = [
+//   {
+//     title: "constants/index.js",
+//     icon: web,
+//   },
+//   {
+//     title: "constants/index.js",
+//     icon: mobile,
+//   },
+//   {
+//     title: "constants/index.js",
+//     icon: backend,
+//   },
+//   {
+//     title: "constants/index.js",
+//     icon: creator,
+//   },
+// ];
 
 const technologies = [
   {
@@ -73,16 +72,12 @@ const technologies = [
     icon: javascript,
   },
   {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
     name: "React JS",
     icon: reactjs,
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
+    name: "MySQL",
+    icon: mysql,
   },
   {
     name: "Tailwind CSS",
@@ -105,8 +100,8 @@ const technologies = [
     icon: git,
   },
   {
-    name: "figma",
-    icon: figma,
+    name: "python",
+    icon: python,
   },
   {
     name: "docker",
@@ -116,55 +111,36 @@ const technologies = [
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
+    title: "Pre University Course",
+    company_name: "Sri Kumaran Children's Home Composite Junior College, Padmanabhanagar",
+    icon: book,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "2019 - 2021",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Subjects studied Physics, Chemistry, Maths, Electronics, French",
+      "Percentage: 65.17%",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
+    title: "Bachelor of Engineering",
+    company_name: "Jyothy Institute of Technology",
+    icon: degree,
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "2021 - 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Studied Artificial Inteliigence and Machine Learning",
+      "CGPA: 7.65",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
+    title: "Web Developer Intern",
+    company_name: "Basava Pracheena Vaidya Anveshana Private Limited",
+    icon: internship,
     iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    date: "September 2024 - Jan 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Designed and developed responsive WordPress-based landing pages, improving user engagement metrics", 
+      "Collaborated with cross-functional teams to deliver integrated visual and ML enhancement solutions"
     ],
   },
 ];
@@ -262,4 +238,4 @@ const projects = [
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export { technologies, experiences, testimonials, projects };
