@@ -18,7 +18,7 @@ import {
   book,
   degree,
   internship,
-  carrent,
+  macbook,
   jobit,
   tripguide,
   threejs,
@@ -174,24 +174,32 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "MacBook Pro Landing Page Clone",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "A visually rich, interactive web experience replicating Apple's premium product page, featuring cinematic scroll animations, 3D MacBook models, and immersive UI/UX transitions, offering a high-performance and modern frontend experience.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "threejs",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "gsap",
         color: "pink-text-gradient",
+      }, 
+      {
+        name: "tailwind",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "zustand",
+        color: "green-text-gradient",
       },
     ],
-    image: carrent,
+    image: macbook,
     source_code_link: "https://github.com/",
   },
   {

@@ -25,7 +25,7 @@ import internship from "./company/internship.png";
 import book from "./company/book.png";
 import degree from "./company/degree.png";
 
-import carrent from "./carrent.png";
+import macbook from "./macbook.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
 
@@ -54,7 +54,7 @@ export {
   internship,
   book,
   degree,
-  carrent,
+  macbook,
   jobit,
   tripguide,
 };
