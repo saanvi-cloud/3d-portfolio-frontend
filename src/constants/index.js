@@ -19,8 +19,8 @@ import {
   degree,
   internship,
   macbook,
-  jobit,
-  tripguide,
+  movieApp,
+  drugRecommender,
   threejs,
 } from "../assets";
 
@@ -203,45 +203,61 @@ const projects = [
     source_code_link: "https://github.com/",
   },
   {
-    name: "Job IT",
+    name: "Movie Search App",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "A fast and responsive movie discovery platform that allows users to search, explore, and browse popular movies in real time using the TMDB API, featuring debounced search, dynamic UI updates, and seamless user experience.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
+        name: "javascript",
         color: "green-text-gradient",
       },
       {
-        name: "scss",
+        name: "tmdb-api",
         color: "pink-text-gradient",
       },
-    ],
-    image: jobit,
-    source_code_link: "https://github.com/",
-  },
-  {
-    name: "Trip Guide",
-    description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
-    tags: [
       {
-        name: "nextjs",
+        name: "tailwind",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "api-integration",
+        color: "green-text-gradient",
+      },
+    ],
+    image: movieApp,
+    source_code_link: "https://github.com/",
+  },
+  {
+    name: "Drug Recommendation System (NLP)",
+    description:
+      "An intelligent medical decision-support web application that analyzes user-provided symptoms and recommends relevant diseases along with treatment suggestions using semantic similarity and NLP-based embeddings, enabling accurate and context-aware recommendations.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "flask",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "python",
         color: "pink-text-gradient",
       },
+      {
+        name: "nlp",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "sentence-transformers",
+        color: "green-text-gradient",
+      },
     ],
-    image: tripguide,
+    image: drugRecommender,
     source_code_link: "https://github.com/",
   },
 ];

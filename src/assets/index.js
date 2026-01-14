@@ -26,8 +26,8 @@ import book from "./company/book.png";
 import degree from "./company/degree.png";
 
 import macbook from "./macbook.png";
-import jobit from "./jobit.png";
-import tripguide from "./tripguide.png";
+import movieApp from "./movieApp.png";
+import drugRecommender from "./drugRecommender.png";
 
 export {
   logo,
@@ -55,6 +55,6 @@ export {
   book,
   degree,
   macbook,
-  jobit,
-  tripguide,
+  movieApp,
+  drugRecommender,
 };
