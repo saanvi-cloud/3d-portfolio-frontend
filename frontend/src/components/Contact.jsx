@@ -5,7 +5,7 @@ import { styles } from "../styles";
 import { EarthCanvas } from "./canvas";
 import { SectionWrapper } from "../hoc";
 import { slideIn } from "../utils/motion";
-import { sendMessage } from "../services/api";
+import { sendContactMessage } from "../services/api";
 
 
 const Contact = () => {
@@ -27,23 +27,13 @@ const Contact = () => {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:5000/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
-      });
+      await sendContactMessage(form);
 
-      const data = await res.json();
-
-      if (res.ok) {
-        alert(" Message sent successfully!");
-        setForm({ name: "", email: "", message: "" });
-      } else {
-        alert(` ${data.error || "Failed to send message"}`);
-      }
-    } catch (err) {
-      console.error(err);
-      alert(" Error connecting to the server. Please try again later.");
+      alert("Message sent successfully!");
+      setForm({ name: "", email: "", message: "" });
+    } catch (error) {
+      console.error(error);
+      alert("Error sending message. Please try again later.");
     } finally {
       setLoading(false);
     }
