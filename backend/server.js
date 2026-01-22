@@ -1,4 +1,4 @@
-// 
+import cors from "cors"; 
 
 const express = require("express");
 const mongoose = require("mongoose");
@@ -8,7 +8,10 @@ require("dotenv").config();
 const contactRoutes = require("./routes/contactRoutes");
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: "*", // restriction neeeds to be added later
+  methods: ["GET", "POST"],
+}));
 app.use(express.json());
 
 //  Local MongoDB connection
