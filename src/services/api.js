@@ -1,7 +1,7 @@
-const API_URL = import.meta.env.VITE_API_URL;
+const BASE_URL = "https://threed-portfolio-backend-prsg.onrender.com";
 
 export const sendContactMessage = async (data) => {
-  const response = await fetch(`${API_URL}/api/contact`, {
+  const response = await fetch(`${BASE_URL}/api/contact`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -10,7 +10,8 @@ export const sendContactMessage = async (data) => {
   });
 
   if (!response.ok) {
-    throw new Error("Failed to send message");
+    const error = await response.text();
+    throw new Error(error || "Failed to send message");
   }
 
   return response.json();
