@@ -22,14 +22,19 @@ app.post("/api/contact", async (req, res) => {
       }
     });
 
-    await transporter.sendMail({
-      from: email,
-      to: process.env.EMAIL_USER,
-      subject: `Portfolio Contact: ${name}`,
-      text: name,
-      text: email,
-      text: message
-    });
+  await transporter.sendMail({
+    from: `"Portfolio Contact" <${process.env.EMAIL_USER}>`,
+    to: process.env.EMAIL_USER,
+    subject: `Portfolio Contact: ${name}`,
+    text: `
+      New contact message from portfolio:
+
+      Name: ${name}
+      Email: ${email}
+      Message:
+      ${message}
+    `
+  });
 
     res.status(200).json({ success: true });
   } catch (err) {
