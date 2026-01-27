@@ -1,4 +1,4 @@
-const BASE_URL = "https://threed-portfolio-backend-prsg.onrender.com";
+const BASE_URL = import.meta.env.VITE_API_URL;
 
 export const sendContactMessage = async (data) => {
   const response = await fetch(`${BASE_URL}/api/contact`, {
